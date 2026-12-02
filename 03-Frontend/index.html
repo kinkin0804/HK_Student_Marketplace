@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HK Student Marketplace</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>HK Student Marketplace</h1>
+    <p>Second-hand items for Hong Kong postgraduate students</p>
+
+    <section class="filter-section" aria-label="Account">
+        <form id="authForm">
+            <label>Username <input name="username" required maxlength="50" autocomplete="username"></label>
+            <label>Password <input name="password" type="password" required maxlength="128" autocomplete="current-password"></label>
+            <label id="emailField" hidden>Email <input name="email" type="email" maxlength="100" autocomplete="email"></label>
+            <button id="authSubmit" type="submit">Log in</button>
+            <button id="authMode" type="button">Create an account</button>
+        </form>
+        <span id="accountName"></span>
+        <button id="logout" type="button" hidden>Log out</button>
+        <p id="authFeedback" aria-live="polite"></p>
+    </section>
+
+    <section id="publishSection" class="filter-section" aria-label="Publish an item" hidden>
+        <form id="publishForm">
+            <label>Title <input name="title" required maxlength="100"></label>
+            <label>Category <select name="category_id" required></select></label>
+            <label>Price (HK$) <input name="price" type="number" min="0" max="99999999.99" step="0.01" required></label>
+            <label>Condition <select name="item_condition">
+                <option>全新</option><option>几乎全新</option><option selected>良好</option><option>一般</option><option>较差</option>
+            </select></label>
+            <label>Description <textarea name="description"></textarea></label>
+            <button type="submit">Publish item</button>
+        </form>
+    </section>
+    <p id="publishFeedback" aria-live="polite">Log in to publish an item.</p>
+
+    <section id="activity" hidden>
+        <h2>My marketplace activity</h2>
+        <button id="refreshActivity" type="button">Refresh activity</button>
+        <p id="activityFeedback" aria-live="polite"></p>
+        <h3>My listings</h3>
+        <ul id="myListings"></ul>
+        <button id="moreListings" type="button" hidden>More listings</button>
+        <h3>My transactions</h3>
+        <ul id="myTransactions"></ul>
+        <button id="moreTransactions" type="button" hidden>More transactions</button>
+    </section>
+
+    <div class="search-section">
+        <input type="text" id="searchInput" placeholder="Search for items...">
+        <button id="searchButton" type="button">Search</button>
+    </div>
+
+    <div class="filter-section">
+        <label for="category">Category:</label>
+        <select id="category">
+            <option value="">All Categories</option>
+            <option value="Electronics">Electronics</option>
+            <option value="Books">Books</option>
+            <option value="Furniture">Furniture</option>
+            <option value="Others">Others</option>
+        </select>
+
+        <label for="min-price">Price (HK$):</label>
+        <input type="number" id="min-price" min="0" placeholder="Min">
+        <span>—</span>
+        <input type="number" id="max-price" min="0" placeholder="Max">
+
+        
+
+        <button id="filterButton" type="button">Apply Filters</button>
+        <button id="resetButton" type="button" class="secondary-button">Reset</button>
+    </div>
+
+    <p id="resultCount" class="result-count" aria-live="polite"></p>
+
+    <div class="items-grid" id="itemsGrid"></div>
+    <button type="button" id="more" hidden>Load more</button>
+    <div id="detailsModal" class="modal" aria-hidden="true">
+        <div class="modal-content" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+            <button type="button" id="closeModal" class="close-button" aria-label="Close">&times;</button>
+            <h2 id="modalTitle">Item Details</h2>
+            <p><strong>Category:</strong> <span id="modalCategory"></span></p>
+            <p><strong>Price:</strong> HK$<span id="modalPrice"></span></p>
+            <p><strong>Condition:</strong> <span id="modalCondition"></span></p>
+            <p><strong>Status:</strong> <span id="modalStatus"></span></p>
+            <p><strong>Description:</strong></p>
+            <p id="modalDescription"></p>
+            <section id="inquiries" hidden>
+                <h3>Inquiries</h3>
+                <ul id="messageList"></ul>
+                <button id="moreMessages" type="button" hidden>Older messages</button>
+                <form id="inquiryForm" hidden>
+                    <label id="buyerField" hidden>Buyer <select id="inquiryBuyer"></select></label>
+                    <label>Message <textarea name="content" required maxlength="2000"></textarea></label>
+                    <button type="submit">Send message</button>
+                    <button id="reserveBuyer" type="button" hidden>Reserve for buyer</button>
+                </form>
+                <p id="inquiryFeedback" aria-live="polite"></p>
+            </section>
+        </div>
+    </div>
+
+    <script src="marketplace.js" defer></script>
+</body>
+</html>
+
+
+
+
