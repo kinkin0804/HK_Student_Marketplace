@@ -1,0 +1,50 @@
+[
+  {
+    "item_id": 199,
+    "seller_id": 34,
+    "category_id": 25,
+    "title": "Sony WH-1000XM5 降噪耳机",
+    "description": "几乎没怎么用过，功能一切正常，附原装收纳盒。",
+    "price": 780.92,
+    "original_price": 1299.00,
+    "item_condition": "几乎全新",
+    "status": "available",
+    "university_id": 1,
+    "district_id": 6,
+    "view_count": 87,
+    "created_at": "2026-10-20 20:00:00",
+    "updated_at": "2026-11-01 20:00:00"
+  },
+  {
+    "item_id": 254,
+    "seller_id": 12,
+    "category_id": 3,
+    "title": "MacBook Pro 14 (M1 Pro)",
+    "description": "因毕业离港，低价转让，保存良好，可当面验机。",
+    "price": 3250.07,
+    "original_price": 5200.00,
+    "item_condition": "良好",
+    "status": "sold",
+    "university_id": 2,
+    "district_id": 15,
+    "view_count": 203,
+    "created_at": "2026-08-15 20:00:00",
+    "updated_at": "2026-11-10 20:00:00"
+  },
+  {
+    "item_id": 1,
+    "seller_id": 7,
+    "category_id": 6,
+    "title": "《机器学习》周志华",
+    "description": "课程教材，只有轻微笔记，可小刀。",
+    "price": 47.09,
+    "original_price": null,
+    "item_condition": "一般",
+    "status": "available",
+    "university_id": 2,
+    "district_id": 7,
+    "view_count": 41,
+    "created_at": "2026-09-10 20:00:00",
+    "updated_at": "2026-09-10 20:00:00"
+  }
+]

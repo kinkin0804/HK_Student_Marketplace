@@ -1,0 +1,38 @@
+[
+  {
+    "user_id": 1,
+    "username": "student0001",
+    "password_hash": "$pbkdf2-sha256$29000$exampleHashPlaceholder$xxxx",
+    "email": "student0001@example.hk",
+    "nickname": "陈伟",
+    "university_id": 1,
+    "district_id": 5,
+    "role": "student",
+    "created_at": "2026-09-01 20:15:00",
+    "last_login_at": "2026-11-16 21:03:00"
+  },
+  {
+    "user_id": 2,
+    "username": "student0002",
+    "password_hash": "$pbkdf2-sha256$29000$exampleHashPlaceholder$yyyy",
+    "email": "student0002@example.hk",
+    "nickname": "李文轩",
+    "university_id": 3,
+    "district_id": 15,
+    "role": "student",
+    "created_at": "2026-09-03 19:40:00",
+    "last_login_at": "2026-11-15 22:10:00"
+  },
+  {
+    "user_id": 999,
+    "username": "admin",
+    "password_hash": "$pbkdf2-sha256$29000$exampleHashPlaceholder$zzzz",
+    "email": "admin@example.hk",
+    "nickname": "平台管理员",
+    "university_id": null,
+    "district_id": null,
+    "role": "admin",
+    "created_at": "2026-08-01 09:00:00",
+    "last_login_at": "2026-11-17 08:30:00"
+  }
+]
